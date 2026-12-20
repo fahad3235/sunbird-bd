@@ -1,0 +1,27 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;background:#fdf7ec;color:#26301f;line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(135deg,#5b2a86,#a4133c 55%,#e07a1f);color:#fff;padding:22px 0 14px}
+h1{margin:0;font-size:1.9rem}h1 .bn{font-weight:600;opacity:.92}
+#tagline{margin:6px 0 12px;opacity:.95}
+#langBtn{background:#fff;color:#5b2a86;border:0;border-radius:999px;padding:7px 16px;font-weight:700;cursor:pointer}
+nav#tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+nav#tabs button{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:7px 14px;cursor:pointer;font:inherit}
+nav#tabs button[aria-current="page"]{background:#fff;color:#5b2a86;font-weight:700}
+main{padding:20px 16px 8px}
+.card{background:#fff;border:1px solid #eadfc8;border-radius:14px;padding:16px;margin:0 0 14px;box-shadow:0 1px 3px rgba(90,60,0,.06)}
+.card h3{margin:0 0 4px}.sci{font-style:italic;color:#6b5a3e}
+.badge{display:inline-block;background:#f3e5ff;color:#5b2a86;border-radius:999px;padding:1px 10px;font-size:.8rem;font-weight:700;margin-left:6px}
+.badge.scarce{background:#ffe3ec;color:#a4133c}.badge.hill{background:#e3f2e1;color:#2e6b30}
+label{display:block;font-weight:600;margin:10px 0 4px}
+input,select,textarea{width:100%;padding:9px;border:1px solid #cdbfa3;border-radius:9px;font:inherit;background:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button.act{background:#5b2a86;color:#fff;border:0;border-radius:9px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer;margin-top:12px}
+button.ghost{background:#fff;color:#a4133c;border:1px solid #a4133c;border-radius:9px;padding:8px 14px;font:inherit;cursor:pointer;margin-top:12px}
+.err{color:#b00020;font-weight:600}.ok{color:#2e6b30;font-weight:700}
+.clue{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #eadfc8;border-radius:10px;padding:10px 12px;margin:0 0 8px}
+.clue input{width:auto;margin-top:4px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+th,td{border:1px solid #eadfc8;padding:8px;text-align:left;vertical-align:top}
+th{background:#f7ecd4}
+footer{padding:14px 16px 30px;color:#6b5a3e;font-size:.9rem}
+@media(max-width:560px){.row{grid-template-columns:1fr}h1{font-size:1.55rem}table{font-size:.88rem}}
